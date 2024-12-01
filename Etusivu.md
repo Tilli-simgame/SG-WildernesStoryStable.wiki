@@ -14,8 +14,12 @@ Metsät tallin ympärillä ovat täynnä vanhoja kivirakennelmia, jotka ovat per
 
 ## Ylläpitäjät / Omistajat
 
-### NIMI
-Historiaa....
+### Patrick Quinn
+
+* **Etsintä ja löytö:** Patrick etsii tasapainoa menneen ja nykyisyyden välillä, pyrkien löytämään uuden merkityksen elämälleen.
+* **Isyyden haasteet:** Hän haluaa olla hyvä isä lapsilleen ja rakentaa heidän kanssaan yhteisiä muistoja, mutta pelkää epäonnistuvansa siinä.
+* **Luonnon ankaruus:** Lapin maisemat tarjoavat hänelle rauhaa, mutta myös haasteita, jotka pakottavat hänet kasvamaan ja kehittymään.
+* **Itsetutkiskelu:** Patrick pohtii, kuka hän todella on – lentäjä, isä, eränkävijä vai jotain aivan muuta.
 
 ### NIMI
 ---
