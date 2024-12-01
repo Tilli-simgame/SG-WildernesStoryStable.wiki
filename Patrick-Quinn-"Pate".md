@@ -1,4 +1,4 @@
-## Patrick Quinnin tarina
+# Patrick Quinnin tarina
 Patrick Quinn syntyi Suomessa irlantilaisille vanhemmille, jotka muuttivat maahan hieman ennen hänen syntymäänsä. Hänen isänsä työskenteli kansainvälisessä kaupassa, mikä merkitsi jatkuvaa muuttoa kaupungista toiseen, ja lapsuutensa Patrick vietti vaihtelevasti Helsingin, Tampereen ja Turun maisemissa. Vaikka kotona puhuttiin irlantilaista englantia, Patrick oppi suomen täydellisesti ja kasvoi omaksuen molempien kulttuurien parhaat puolet: irlantilaisen huumorin ja kertomaperinteen sekä suomalaisen periksiantamattomuuden.
 
 Patrickin elämään tuli varhain mukaan myös taivas. Jo teini-ikäisenä hän tiesi haluavansa lentäjäksi, ja heti armeijan jälkeen hän suuntasi ilmailuopistoon, jossa hänestä tuli liikennelentäjä. Työ vei Patrickin korkeuksiin ja maailman eri kolkkiin, mutta vaati myös veronsa – pitkät työpäivät ja jatkuva poissaolo kotoa loivat kuilun hänen ja hänen vaimonsa välille.
