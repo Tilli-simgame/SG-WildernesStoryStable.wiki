@@ -40,5 +40,5 @@ Kenttä on tasoitettu hiekkapohjainen alue metsän laidalla. Sen vieressä kasva
 ### Kotitalo
 Vanha ja viehättävä hirsirakennus, jossa on iso kivinen takka ja kodikas keittiö. Talo sijaitsee hieman korkeammalla paikalla, josta avautuu näkymä tallille ja ympäröivään laaksoon.
 
-Tarkemmat kuvausket täällä.
+[Tarkemmat kuvaukset täällä](https://github.com/Tilli-simgame/SG-WildernesStoryStable/wiki/Ymp%C3%A4rist%C3%B6).
 
