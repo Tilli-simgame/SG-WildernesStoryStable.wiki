@@ -1,6 +1,6 @@
 # Roolipelin ympäristö: Lapin talli ja kylä
 
-### **Yleiskuvaus**
+## **Yleiskuvaus**
 Roolipelin ympäristö sijoittuu Lappiin, syrjäisen tunturialueen läheisyyteen. Keskipisteenä on **Patrick Quinnin talli**, joka toimii pelaajien tukikohtana ja juonen käänteiden keskipisteenä. Tallin lähellä sijaitsee pieni kylä, joka tarjoaa tukipalveluita, juonivihjeitä ja sivujuonteita. Alue on tunnettu upeista maisemistaan, karuista tuntureista, tiheistä metsistä ja rauhallisista järvistä. Talvisin paksu lumi peittää maan, kun taas kesäisin yötön yö valaisee ympäristöä.
 
 ---
