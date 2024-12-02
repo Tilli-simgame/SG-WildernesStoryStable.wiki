@@ -51,8 +51,6 @@ Tallin ja kylän välissä ja ympärillä on henkeäsalpaavan kaunis luonto, jok
    - Metsissä on nähty omituisia valoja, jotka voivat johdattaa pelaajat vanhaan saamelaisrituaalipaikkaan tai piilotettuun luolaan.
 2. **Tunturilammen legenda:** 
    - Lammen kerrotaan olevan kirouksen alainen, ja kyläläiset välttävät sitä talvisin. Pelaajat voivat tutkia legendaa ja selvittää sen todellisuuden.
-3. **Vanha saamelaispyhäkkö:** 
-   - Yksi metsän syrjäisistä osista kätkee pyhäkön, jota käytettiin muinoin rituaaleihin. Se voi olla tärkeä juonen käännekohta.
 
 ---
 
