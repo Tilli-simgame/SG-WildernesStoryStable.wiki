@@ -47,6 +47,8 @@ NPC-hahmot (non-player characters) ovat olennaisia roolipelin maailman rakentaji
 
 NPC-hahmot ovat tärkeä osa roolipelin maailmaa ja toimivat pelaajien oppaina, liittolaisina ja haasteiden tarjoajina. Pelinjohtajan tulee muokata heidän rooliaan ja osuuttaan tarinan edetessä, jotta peli säilyy jännittävänä ja dynaamisena.
 
+# Hahmolistaus
+
 ## 1. Emilia "Emmi"
 - **Historia:** 16-vuotias Emmi on asunut alueella koko ikänsä. Hänen vanhempansa pyörittävät maatilaa kylän laitamilla, mutta Emmi viettää mieluummin aikaa hevosten ja luonnon parissa.
 - **Nykyisyys:** Emmi tutkii lähimetsiä ja kirjaa havaintojaan pieneen muistikirjaan. Hän on tallilla aina kun voi.
