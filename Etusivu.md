@@ -6,10 +6,6 @@ Erämaan reunalle perustettu talli on ollut vuosikymmeniä rauhan tyyssija heill
 
 Paikallinen kylä, joka sijaitsee lyhyen ratsastusmatkan päässä, pitää tallia osana omaa historiaansa. Sanotaan, että tallin perustaneet olivat ensimmäisiä asukkaita tällä syrjäisellä alueella, ja heidän rakennuksensa muodostivat pohjan kylän synnylle.
 
-Esim jotain tällästä mystiikkaa syytä tallille, tää nyt oli ihan vaan oma heitto:
-
-Metsät tallin ympärillä ovat täynnä vanhoja kivirakennelmia, jotka ovat peräisin kauan sitten kadonneelta kulttuurilta. Jotkut paikalliset väittävät nähneensä öisin valoja syvällä metsässä, mutta harva uskaltaa mennä tarkistamaan.
-
 ---
 
 ## Ylläpitäjät / Omistajat
@@ -21,20 +17,9 @@ Metsät tallin ympärillä ovat täynnä vanhoja kivirakennelmia, jotka ovat per
 * **Luonnon ankaruus:** Lapin maisemat tarjoavat hänelle rauhaa, mutta myös haasteita, jotka pakottavat hänet kasvamaan ja kehittymään.
 * **Itsetutkiskelu:** Patrick pohtii, kuka hän todella on – lentäjä, isä, eränkävijä vai jotain aivan muuta.
 
-### NIMI
----
-
----
-
 ## NPC:t
 
-Heitin tähän nyt jotain randomia...
-
-### NIMI
-Nuori tallityttö, joka viettää vapaa-aikansa tutkimassa läheisiä metsiä. Hän on utelias ja usein ensimmäinen, joka huomaa oudot tapahtumat.
-
-### NIMI
-Kokenut hevoshoitaja ja korjausmies, joka on asunut alueella koko elämänsä. Hän kertoo mielellään vanhoja tarinoita, mutta harvoin vastaa suoraan kysymyksiin.
+Hahmolistaus täällä.
 
 ---
 
@@ -55,8 +40,5 @@ Kenttä on tasoitettu hiekkapohjainen alue metsän laidalla. Sen vieressä kasva
 ### Kotitalo
 Vanha ja viehättävä hirsirakennus, jossa on iso kivinen takka ja kodikas keittiö. Talo sijaitsee hieman korkeammalla paikalla, josta avautuu näkymä tallille ja ympäröivään laaksoon.
 
----
+Tarkemmat kuvausket täällä.
 
-## Suunnitelmat ja tulevaisuus
-
-TODO
