@@ -23,7 +23,7 @@ Tallialue on pelin keskipiste, josta käsin pelaajat operoivat ja vuorovaikuttav
 ---
 
 ### 2. **Kylä**
-Kylä sijaitsee noin 10 kilometrin päässä tallilta ja toimii tärkeänä resurssikeskuksena pelaajille. Sen väkiluku on noin 150.
+Kylä sijaitsee noin 5 kilometrin päässä tallilta ja toimii tärkeänä resurssikeskuksena pelaajille. Sen väkiluku on noin 150.
 - **Kyläkeskus:** 
   - Keskeinen aukio, jossa sijaitsevat kauppa, pieni kahvila ja postilaatikko. Alue on kylän asukkaiden kohtaamispaikka.
 - **Kyläkauppa:** 
@@ -47,7 +47,6 @@ Tallin ja kylän välissä ja ympärillä on henkeäsalpaavan kaunis luonto, jok
 ---
 
 ## **Erityispiirteet ja mysteerit**
-Ympäristön juonen kannalta tärkeät erityispiirteet voivat tuoda peliin yllätyksiä ja salaisuuksia:
 1. **Metsän arvoitukset:** 
    - Metsissä on nähty omituisia valoja, jotka voivat johdattaa pelaajat vanhaan saamelaisrituaalipaikkaan tai piilotettuun luolaan.
 2. **Tunturilammen legenda:** 
