@@ -1,8 +1,11 @@
 # **Tallin hevoset ja niiden kuvaukset**
 
-## **1. Yakut-poni**
+## **1. Taiga**
+![Taiga](https://github.com/Tilli-simgame/SG-WildernesStoryStable/blob/c87e832d847b74127e85d0e27f51738b79d63199/assets/img/taiga_thumb.jpg)
 - **Nimi:** *Taiga*
-- **Kuvaus:** Pieni mutta sitkeä Yakut-poni, jolla on paksu talviturkki ja karhumainen olemus.
+- **Rotu:** Yakut poni
+- **Säkäkorkeus:** 142cm
+- **Kuvaus:** Pieni mutta sitkeä Yakut-poni jolla on paksu talviturkki.
 - **Luonne:** Älykäs ja itsenäinen, mutta omapäinen.
 - **Roolipelissä:** 
   - Johdattaa pelaajat turvallisesti kotiin eksymisen sattuessa.
