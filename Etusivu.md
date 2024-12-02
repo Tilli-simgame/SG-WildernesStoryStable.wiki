@@ -19,7 +19,7 @@ Paikallinen kylä, joka sijaitsee lyhyen ratsastusmatkan päässä, pitää tall
 
 ## NPC:t
 
-Hahmolistaus täällä.
+[Hahmolistaus täällä](https://github.com/Tilli-simgame/SG-WildernesStoryStable/wiki/NPC-hahmolistaus).
 
 ---
 
