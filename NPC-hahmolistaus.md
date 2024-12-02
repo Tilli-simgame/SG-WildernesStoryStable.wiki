@@ -28,7 +28,7 @@ NPC-hahmot (non-player characters) ovat olennaisia roolipelin maailman rakentaji
    - Tärkeät NPC:t voivat olla vahvoja tukijoita tai haasteita, mutta niiden kyvyt ja tiedot tulisi sovittaa pelin yleiseen tasoon.
 
 4. **Säännöt NPC:n kuolemattomuudelle:**
-   - Jos pelaajat päätyvät konfliktiin NPC:n kanssa, pelinjohtajan tulee harkita huolellisesti, voiko NPC kuolla tai poistua pelistä. Esimerkiksi Martti-pappi voi olla kylän moraalinen kompassi, joten hänen poistumisensa vaikuttaa merkittävästi tarinaan.
+   - Jos pelaajat päätyvät konfliktiin NPC:n kanssa, vain ylläpitäjä(t) voivat päättää esim voiko NPC kuolla tai poistua pelistä.
 
 ## **Esimerkkejä NPC-hahmojen käyttötavoista**
 1. **Tietojen antajat:**
