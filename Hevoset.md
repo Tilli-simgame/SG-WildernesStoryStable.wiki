@@ -16,6 +16,8 @@
 ## **2. Kasper**
 ![Kasper](https://github.com/Tilli-simgame/SG-WildernesStoryStable/blob/7c5afa573bc406ba55555c00a6f91486e04860d5/assets/img/kasper_thumb.jpg)
 - **Nimi:** *Kasper z Wiatru, "Kasper"*
+- **Rotu:** Konik
+- **Säkäkorkeus:** 136cm
 - **Kuvaus:** Harmahtava, vaatimattoman näköinen, mutta kestävä ja varmajalkainen konik-ruuna.
 - **Luonne:** Tasapainoinen ja helposti lähestyttävä.
 - **Roolipelissä:** 
