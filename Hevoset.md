@@ -13,13 +13,13 @@
 
 ---
 
-## **2. Konik**
+## **2. Kasper**
 ![Kasper](https://github.com/Tilli-simgame/SG-WildernesStoryStable/blob/7c5afa573bc406ba55555c00a6f91486e04860d5/assets/img/kasper_thumb.jpg)
-- **Nimi:** *Kasper*
+- **Nimi:** *Kasper z Wiatru, "Kasper"*
 - **Kuvaus:** Harmahtava, vaatimattoman näköinen, mutta kestävä ja varmajalkainen konik-ruuna.
 - **Luonne:** Tasapainoinen ja helposti lähestyttävä.
 - **Roolipelissä:** 
-  - Luotettava vaellusratsu, erityisesti aloitteleville pelaajille.
+  - Luotettava vaellusratsu, erityisesti aloitteleville ratsastajille ja nuorille/lapsille.
   - Tunnetaan "vaistosta" löytää piilotettuja polkuja ja kätköjä.
 
 ---
