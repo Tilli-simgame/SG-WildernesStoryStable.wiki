@@ -28,13 +28,15 @@
 
 ---
 
-## **3. Hucul (Karpaattienhevonen)**
-- **Nimi:** *Vuokko*
+## **3. Vuokko**
+- **Nimi:** *Vesna z Źródła, "Vuokko"*
+- **Rotu:** Hucul
+- **SP:** tamma
 - **Kuvaus:** Pieni ja voimakas tamma, jolla on villava karva ja tyyni olemus.
 - **Luonne:** Rauhallinen mutta rohkea. Erinomainen jyrkissä maastoissa.
 - **Roolipelissä:** 
-  - Sopii haastaviin maastoihin ja toimii hyvin varusteiden kuljetuksessa.
-  - Ennustaa sään äkillisiä muutoksia, mikä auttaa pelaajia valmistautumaan.
+  - Sopii haastaviin maastoihin ja toimii hyvin "rahtihevosena".
+  - "Ennustaa/Lukee" sään äkillisiä muutoksia, vaistoaa mikäli sää on muuttumassa
 
 ---
 
