@@ -48,10 +48,7 @@ Tallin ja kylän välissä ja ympärillä on henkeäsalpaavan kaunis luonto, jok
 
 ## **Erityispiirteet ja mysteerit**
 1. **Metsän arvoitukset:** 
-   - Metsissä on nähty omituisia valoja, jotka voivat johdattaa pelaajat vanhaan saamelaisrituaalipaikkaan tai piilotettuun luolaan.
-2. **Tunturilammen legenda:** 
-   - Lammen kerrotaan olevan kirouksen alainen, ja kyläläiset välttävät sitä talvisin. Pelaajat voivat tutkia legendaa ja selvittää sen todellisuuden.
-
+   - Metsissä on nähty omituisia valoja, jotka voivat johdattaa pelaajat vanhaan rituaalipaikkaan tai piilotettuun luolaan.
 ---
 
 ## **Tunnelman luominen**
