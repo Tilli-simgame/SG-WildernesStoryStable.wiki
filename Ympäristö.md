@@ -40,7 +40,7 @@ Tallin ja kylän välissä ja ympärillä on henkeäsalpaavan kaunis luonto, jok
   - Metsissä voi löytää vanhoja poroaitauksia, unohdettuja mökkejä ja jopa muinaisia saamelaispaikkoja.
 - **Järvet ja joet:** 
   - Alueella on useita pieniä järviä ja puroja, joissa voi kalastaa tai vain nauttia maisemista.
-  - Pääjärvi, **Tunturilampi**, on tunnettu syvänsinisestä vedestään ja vanhasta legendasta vedenhengeistä.
+  - Pääjärvi, **Tunturilampi**, on tunnettu syvänsinisestä vedestään ja mysteereistään.
 - **Hylätty kaivos:** 
   - Metsän laidalla on vanha ja hylätty kaivos, joka voi olla juonen kannalta tärkeä. Kaivoksessa on vaaroja, mutta myös mahdollisuus löytää arvokkaita esineitä tai tietoa.
 
