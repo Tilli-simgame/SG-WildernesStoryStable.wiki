@@ -60,7 +60,7 @@
 
 ---
 
-## **6. Schwarzwälder Kaltblut (Musta metsänhevonen)**
+## **6. Schwarzwälder Kaltblut**
 ### **Ensimmäinen hevonen**
 - **Nimi:** *Odin*
 - **Kuvaus:** Tumma ja jykevä ruuna, jolla on aaltoileva harja. Täydellinen työhevonen.
