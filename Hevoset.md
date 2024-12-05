@@ -103,5 +103,3 @@
 - **Mysteerit:** Willow ja Ash ovat keskeisiä hahmoja tallin yliluonnollisissa tapahtumissa ja tarjoavat pelaajille mahdollisuuden tutkia niiden salaperäistä historiaa.
 - **Selviytyminen:** Tundra, Vuokko ja Kasper tarjoavat erinomaiset mahdollisuudet selviytyä erämaan ankarissa olosuhteissa.
 - **Kumppanuus:** Pelaajien tulee rakentaa luottamusta erityisesti haastavien hevosten, kuten Shadow'n, Ashin ja Taigan kanssa.
-
-Tämä kattava hevosvalikoima rikastuttaa tallin maailmaa ja tarjoaa pelaajille monipuolisia mahdollisuuksia niin tarinankerrontaan kuin toimintaan.
